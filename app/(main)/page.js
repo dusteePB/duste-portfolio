@@ -78,12 +78,12 @@ Memory: 6 GB`}
             <a
               className="projectbox"
               style={{ backgroundImage: "url(pics/unselectedperiodic.png)" }}
-              href="index2.html"
+              href="/"
             >
               {" "}
             </a>
 
-            <a href="index2.html" className="smallname">
+            <a href="/" className="smallname">
               periodic days
             </a>
           </div>
@@ -112,12 +112,12 @@ Memory: 6 GB`}
             <a
               className="projectbox"
               style={{ backgroundImage: "url(pics/placeholder.jpg)" }}
-              href="index2.html"
+              href="/"
             >
               {" "}
             </a>
 
-            <a href="index2.html" className="smallname">
+            <a href="/" className="smallname">
               ???
             </a>
           </div>
