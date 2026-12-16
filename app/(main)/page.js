@@ -166,7 +166,7 @@ Memory: 6 GB`}
             <a
               className="projectbox"
               style={{ backgroundImage: "url(pics/history.png)" }}
-              href="indexhistory.html"
+              href="/history"
             >
               {" "}
             </a>
