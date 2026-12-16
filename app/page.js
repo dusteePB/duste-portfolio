@@ -55,7 +55,7 @@ duste@archlinux
 OS: Manjaroo Linux
 WM: i3
 CPU: Intel i5-3470
-GPU: RTX 5090ti 32GB
+G /PU: RTX 5090ti 32GB
 Memory: 6 GB`}
             </pre>
           </div>
@@ -125,7 +125,7 @@ Memory: 6 GB`}
             <a
               className="projectbox"
               style={{ backgroundImage: "url(pics/unselectedgame.png)" }}
-              href="index_game.html"
+              href="/games"
             >
               {" "}
             </a>
