@@ -2,7 +2,7 @@ export default function HistoryPage() {
   return (
     <>
       <div
-        className="body w-9/10 justify-self-center"
+        className="body w-9/10 justify-self-center m-auto"
         style={{
           backgroundImage: "url('/pics/paperwallpaper.png')",
           backgroundAttachment: "unset",
@@ -79,7 +79,7 @@ export default function HistoryPage() {
       <hr />
       <br />
       <div
-        className="body w-9/10 justify-self-center"
+        className="body w-9/10 justify-self-center m-auto"
 style={{
           backgroundImage: "url('/pics/paperwallpaper.png')",
           backgroundAttachment: "unset",
