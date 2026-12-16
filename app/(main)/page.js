@@ -176,7 +176,7 @@ Memory: 6 GB`}
             <a
               className="projectbox"
               style={{ backgroundImage: "url(pics/songs.png)" }}
-              href="indexmv.html"
+              href="/songs"
             >
               {" "}
             </a>
@@ -186,7 +186,7 @@ Memory: 6 GB`}
             <a
               className="projectbox"
               style={{ backgroundImage: "url(pics/games.jpg)" }}
-              href="indexgame.html"
+              href="/"
             >
               {" "}
             </a>
