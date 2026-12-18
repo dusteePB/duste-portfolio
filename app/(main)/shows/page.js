@@ -7,7 +7,7 @@ const MovieElement = ({ name, bg, img, color, children }) => {
         style={{ backgroundImage: `url(${bg})` }}
       >
         <span
-          className="smalltitle rounded-[20px] m-1/20"
+          className="smalltitle rounded-[20px] m-[5%]"
           style={{ backgroundColor: color }}
         >
           {name}
@@ -17,7 +17,7 @@ const MovieElement = ({ name, bg, img, color, children }) => {
             className="wallpaper mb-0"
             style={{ backgroundImage: `url(${img})` }}
           ></div>
-          <div className="mr-7/10">
+          <div className="mr-[70%]">
             <br />
             <br />
             <br />
